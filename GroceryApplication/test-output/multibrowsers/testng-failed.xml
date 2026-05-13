@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="classes" name="Failed suite [multibrowsers]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="classes" name="Test2(failed)">
+    <parameter name="browsers" value="firefox"/>
+    <classes>
+      <class name="testscripts.HomeTest">
+        <methods>
+          <include name="verifyUserIsAbleToSucessfullyLogOut"/>
+          <include name="initializeBrowser"/>
+          <include name="verifyUserIsAbletoclickAdminUsersMoreInfo"/>
+          <include name="verifyUserIsAbleToClickManageNewsMoreInfo"/>
+          <include name="verifyUserIsAbleToClickManageContactmoreInfo"/>
+          <include name="driverQuit"/>
+        </methods>
+      </class> <!-- testscripts.HomeTest -->
+    </classes>
+  </test> <!-- Test2(failed) -->
+</suite> <!-- Failed suite [multibrowsers] -->
